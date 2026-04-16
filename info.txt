@@ -1,0 +1,1 @@
+Repository created for demonstrating GitLab-flow branching strategy.
