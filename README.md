@@ -8,3 +8,7 @@ Variant: 4
 
 Strategy: GitLab-flow
 
+
+
+New feature added in branch feature/add-new-file.
+
